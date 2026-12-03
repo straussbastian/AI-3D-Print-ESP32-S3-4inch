@@ -1,0 +1,11 @@
+# Erzeugt beim ersten Testlauf aus dem Waveshare-Modell
+referenz/cache/
+__pycache__/
+
+# FreeCAD-Sicherungskopien
+*.FCBak
+
+# Material von Waveshare (Urheberrecht bei Waveshare, siehe README: selbst herunterladen)
+referenz/*.zip
+referenz/*.jpg
+referenz/ausschnitt_*.png
